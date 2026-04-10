@@ -133,3 +133,4 @@ input::placeholder, textarea::placeholder {
     border-color: rgba(0, 0, 0, 0.20);
     box-shadow: 0 0 0 4px rgba(255, 204, 0, 0.35);
     background: rgba(255, 255, 255, 0.75);
+}
